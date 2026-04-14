@@ -1,0 +1,16 @@
+{
+  "version": "1",
+  "kind": "visman",
+  "id": "mother-q-home",
+  "name": "Mother Q Home",
+  "description": "Standalone Mother Q home scene package for the VisMan marketplace migration batch.",
+  "entry": "scene.yaml",
+  "tags": [
+    "mother",
+    "3d",
+    "scene"
+  ],
+  "sources": [
+    "scene.yaml"
+  ]
+}
